@@ -1,5 +1,5 @@
-# Los siete hermanos: dibujos
+# Los siete hermanos
 
-Dibujos, videos y sonidos que el juego baja la primera vez que se abre. No hay nada para instalar acá.
+La última versión del juego para Android (.apk) y Windows (.zip), y los dibujos, videos y sonidos que el juego baja la primera vez que se abre.
 
 Todos los derechos reservados.

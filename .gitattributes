@@ -1,1 +1,3 @@
 *.pck binary -delta -diff
+*.apk binary -delta -diff
+*.zip binary -delta -diff
